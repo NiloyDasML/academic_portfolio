@@ -622,7 +622,7 @@
     /* ── EDUCATION ── */
     .edu-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
       gap: 1.25rem
     }
 
@@ -1390,14 +1390,13 @@
         <h1 class="hero-name">Niloy <em>Das</em></h1>
         <!-- <p class="hero-sub">B.Sc. (Engg.) Candidate &nbsp;·&nbsp; Class Rank: 1st &nbsp;·&nbsp; Aspiring MS/PhD
           Researcher</p> -->
-        <p class="hero-sub">B.Sc. (Engg.) Graduate &nbsp;·&nbsp; AI Researcher &nbsp;·&nbsp; Problem Solver</p>
+        <p class="hero-sub">B.Sc. (Engg.) Graduate &nbsp;·&nbsp; M.Sc. Student &nbsp;·&nbsp; AI Researcher</p>
         <p class="hero-bio">
           Information and Communication Engineering graduate from Noakhali Science and Technology University with a
           strong academic foundation, specializing in artificial intelligence, data analytics, and emerging
           technologies. Experienced in cutting-edge research, including explainable AI, large language models (LLMs),
           and quantum learning, with peer-reviewed publications and international conference
-          acceptances. Aiming to pursue graduate studies (MS/PhD) to advance research at the intersection of quantum
-          computing, next-generation wireless systems, and trustworthy AI.
+          acceptances. Currently an M.Sc. student at NSTU and preparing to begin a PhD in Electrical and Computer Engineering at Tennessee Technological University (Spring 2027), with a focus on AI for next-generation wireless systems.
         </p>
 
         <div class="interests-block">
@@ -1451,6 +1450,14 @@
       <h2 class="sh-title">Education</h2>
       <div class="edu-grid">
         <div class="edu-card reveal">
+          <div class="edu-year">2025 – Present</div>
+          <div class="edu-degree">M.Sc. in Information and Communication Engineering</div>
+          <div class="edu-inst">Noakhali Science and Technology University (NSTU), Bangladesh</div>
+          <span class="edu-badge">In progress</span>
+          <p class="edu-desc">Postgraduate program in progress, alongside research in AI for next-generation wireless
+            communication and integrated sensing and communication.</p>
+        </div>
+        <div class="edu-card reveal" style="transition-delay:.06s">
           <div class="edu-year">2020 – 2025</div>
           <div class="edu-degree">B.Sc. (Engg.) in Information and Communication Engineering</div>
           <div class="edu-inst">Noakhali Science and Technology University (NSTU), Bangladesh</div>
@@ -1494,8 +1501,7 @@
           <ul class="rc-body">
             <li>Designed a novel hybrid quantum-classical framework employing <em>Variational Quantum Eigensolver
                 (VQE)</em> and <em>Quantum Approximate Optimization Algorithm (QAOA)</em> via
-              <em>Qiskit</em> and <em>PennyLane</em> for spatiotemporal crime pattern classification, contributing to a
-              manuscript under review at <em>IEEE GLOBECOM 2026</em>.
+              <em>Qiskit</em> and <em>PennyLane</em> for spatiotemporal crime pattern classification, with the work presented at <em>IEEE i-COSTE 2026</em> and a related manuscript under review at <em>IEEE Transactions on AI</em>.
             </li>
             <li>Implemented a full simulation pipeline and transformer-based scheduling model for OTFS-ISAC in
               Reconfigurable Holographic Surface (RHS)-enabled LEO satellite networks; contributed to an accepted paper
@@ -1522,8 +1528,7 @@
               interpretability for hepatitis prognosis, achieving 99.25% classification accuracy; published in <em>PLOS
                 ONE</em> (Q1 journal, IF ≈ 3.7).</li>
             <li>Applied Particle Swarm Optimization (PSO)-based hyperparameter tuning combined with LIME and SHAP
-              explanations for reliable breast cancer diagnosis, achieving 99.1% accuracy; manuscript under review at
-              <em>Applied Computational Intelligence and Soft Computing</em>.
+              explanations for reliable breast cancer diagnosis, achieving 99.1% accuracy; published in <em>Applied Computational Intelligence and Soft Computing</em> (2026).
             </li>
             <li>Pioneered clinically interpretable, high-performing diagnostic models that balance predictive power with
               transparency, advancing trustworthy AI for healthcare applications.</li>
@@ -1566,7 +1571,7 @@
       <p class="sh-label">Scholarly Output</p>
       <h2 class="sh-title">Publications</h2>
 
-      <div class="pub-group-hd">Peer-Reviewed Journal</div>
+      <div class="pub-group-hd">Peer-Reviewed Journals</div>
       <div class="pub-item reveal">
         <div class="pub-n">[1]</div>
         <div>
@@ -1578,10 +1583,19 @@
             10.1371/journal.pone.0319078<span class="badge b-pub">Published</span><span class="badge b-pub"><a href="https://doi.org/10.1371/journal.pone.0319078" target="_blank">View</a></span></div>
         </div>
       </div>
+      <div class="pub-item reveal" style="transition-delay:.08s">
+        <div class="pub-n">[2]</div>
+        <div>
+          <div class="pub-title">PSO-XAI: An Optimized and Interpretable Approach for Breast Cancer Diagnosis</div>
+          <div class="pub-authors">M. Raquib, <strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>Applied Computational Intelligence and Soft Computing</em>, 2026. doi:
+            10.1155/acis/2884363<span class="badge b-pub">Published</span><span class="badge b-pub"><a href="https://doi.org/10.1155/acis/2884363" target="_blank">View</a></span></div>
+        </div>
+      </div>
 
       <div class="pub-group-hd">Peer-Reviewed Conference Proceedings</div>
       <div class="pub-item reveal">
-        <div class="pub-n">[2]</div>
+        <div class="pub-n">[3]</div>
         <div>
           <div class="pub-title">OTFS-Enabled ISAC Scheduling for LEO Satellite with Reconfigurable Holographic Surfaces
             Using a Transformer Approach</div>
@@ -1590,47 +1604,66 @@
               class="badge b-accept">Accepted</span><span class="badge b-pub"><a href="https://doi.org/10.36227/techrxiv.177078189.91778386" target="_blank">View</a></span></div>
         </div>
       </div>
-
-      <div class="pub-group-hd">Under Review</div>
-      <div class="pub-item reveal">
-        <div class="pub-n">[3]</div>
-        <div>
-          <div class="pub-title">PSO-XAI: A PSO-Enhanced Explainable AI Framework for Reliable Breast Cancer Detection
-          </div>
-          <div class="pub-authors">M. Raquib, <strong>N. Das</strong>, F. S. Prity, A. A. Fahim, S. A. Murad, M. A.
-            Hossain, M. D. Hoque, M. A. Moni</div>
-          <div class="pub-venue"><em>Applied Computational Intelligence and Soft Computing</em>. arXiv:2510.20611<span
-              class="badge b-review">Under Review</span><span class="badge b-review"><a href="https://arxiv.org/abs/2510.20611" target="_blank">View</a></span></div>
-        </div>
-      </div>
       <div class="pub-item reveal" style="transition-delay:.08s">
         <div class="pub-n">[4]</div>
         <div>
           <div class="pub-title">Domain-Aware Hybrid Quantum Learning via Correlation-Guided Circuit Design for Crime
             Pattern Analytics</div>
-          <div class="pub-authors"><strong>N. Das</strong>, A. Adhikary, S. S. Hassan, Y. Qiao, Z. Han, T. Ratnarajah,
-            C. S. Hong</div>
-          <div class="pub-venue"><em>IEEE GLOBECOM 2026</em> (submitted). arXiv:2604.07389<span
-              class="badge b-review">Under Review</span><span class="badge b-review"><a href="https://arxiv.org/abs/2604.07389" target="_blank">View</a></span></div>
+          <div class="pub-authors"><strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>IEEE i-COSTE 2026</em>. arXiv:2604.07389<span
+              class="badge b-accept">Presented</span><span class="badge b-pub"><a href="https://arxiv.org/abs/2604.07389" target="_blank">View</a></span></div>
+        </div>
+      </div>
+      <div class="pub-item reveal" style="transition-delay:.16s">
+        <div class="pub-n">[5]</div>
+        <div>
+          <div class="pub-title">An IoT-Driven Framework for Earthquake Forecasting Using Satellite Imagery, Machine
+            Learning, and Sensor Data</div>
+          <div class="pub-authors">M. A. Chowdhury, A. Adhikary, <strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>MIET 2026</em><span class="badge b-accept">Presented</span></div>
+        </div>
+      </div>
+      <div class="pub-item reveal" style="transition-delay:.24s">
+        <div class="pub-n">[6]</div>
+        <div>
+          <div class="pub-title">A Multi-Method Framework for Depression Detection</div>
+          <div class="pub-authors">F. Muniat, <strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>IEEE COMPAS 2026</em><span class="badge b-accept">Presented</span></div>
         </div>
       </div>
 
-      <div class="pub-group-hd">Submitted</div>
+      <div class="pub-group-hd">Under Review</div>
       <div class="pub-item reveal">
-        <div class="pub-n">[5]</div>
+        <div class="pub-n">[7]</div>
         <div>
-          <div class="pub-title">A Multi-Method Framework for Depression Detection: Integrating TextBlob and VADER with
-            Clustering and Fuzzy Sentiment Analysis</div>
-          <div class="pub-authors">F. Muniat, T. Z. Khan, <strong>N. Das</strong>, S. J. Soheli, Y. Qiao, A. Adhikary
-          </div>
-          <div class="pub-venue"><em>Int. Conference on PECCII</em>, 2026<span class="badge b-submit">Submitted</span>
-          </div>
+          <div class="pub-title">Edge-Assisted Quantum-Classical Hybrid Architectures for Domain and Correlation-Aware
+            Crime Pattern Analytics</div>
+          <div class="pub-authors"><strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>IEEE Transactions on AI</em><span class="badge b-review">Under Review</span></div>
+        </div>
+      </div>
+      <div class="pub-item reveal" style="transition-delay:.08s">
+        <div class="pub-n">[8]</div>
+        <div>
+          <div class="pub-title">An Explainable AI Framework for ISAC in Holographic MIMO-Aided Energy-Efficient 6G
+            Networks</div>
+          <div class="pub-authors"><strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>IEEE OJ-COMS</em><span class="badge b-review">Under Review</span></div>
+        </div>
+      </div>
+      <div class="pub-item reveal" style="transition-delay:.16s">
+        <div class="pub-n">[9]</div>
+        <div>
+          <div class="pub-title">A VAE-Driven Multi-Task Satellite-Aided Semantic Communication Framework for 6G-Enabled
+            Connected Autonomous Vehicles</div>
+          <div class="pub-authors">S. M. A. Alam, <strong>N. Das</strong>, <em>et al.</em></div>
+          <div class="pub-venue"><em>IEEE ICC</em>. arXiv:2607.13494<span class="badge b-review">Under Review</span><span class="badge b-review"><a href="https://arxiv.org/abs/2607.13494" target="_blank">View</a></span></div>
         </div>
       </div>
 
       <div class="pub-group-hd">Manuscripts in Preparation</div>
       <div class="pub-item reveal">
-        <div class="pub-n">[6]</div>
+        <div class="pub-n">[10]</div>
         <div>
           <div class="pub-title">Transformer-Based OTFS-ISAC Scheduling in Cooperative LEO RHS Systems with
             Physics-Aware Learning</div>
@@ -1639,27 +1672,17 @@
         </div>
       </div>
       <div class="pub-item reveal" style="transition-delay:.08s">
-        <div class="pub-n">[7]</div>
+        <div class="pub-n">[11]</div>
         <div>
-          <div class="pub-title">Quantum-Inspired Hybrid Learning Framework for Edge-Enabled Crime Pattern
-            Identification</div>
-          <div class="pub-authors"><strong>N. Das</strong>, A. Adhikary, Y. Qiao, M. Gain, M. S. Ahsan, Z. Han, C. S.
-            Hong</div>
-          <div class="pub-venue"><em>Manuscript in Preparation</em>, 2026<span class="badge b-prep">In Prep</span></div>
-        </div>
-      </div>
-      <div class="pub-item reveal" style="transition-delay:.16s">
-        <div class="pub-n">[8]</div>
-        <div>
-          <div class="pub-title">A Hybrid CNN-Based Transformer Framework for SAR-Based Flood Detection</div>
-          <div class="pub-authors"><strong>N. Das</strong>, M. Raquib, S. Islam, A. Rahman</div>
+          <div class="pub-title">FedISAC+: Resource-Aware Federated ISAC Framework for 6G mmWave Networks</div>
+          <div class="pub-authors"><strong>N. Das</strong>, <em>et al.</em></div>
           <div class="pub-venue"><em>Manuscript in Preparation</em>, 2026<span class="badge b-prep">In Prep</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS — v1-style grid with featured card -->
+<!-- PROJECTS — v1-style grid with featured card -->
   <section id="projects">
     <div class="wrap">
       <p class="sh-label">Applied Work</p>
@@ -1689,7 +1712,7 @@
           <div class="proj-type">Research Project &nbsp;·&nbsp; 2025 – Present</div>
           <div class="proj-title">Hybrid Quantum-Classical Framework for Crime Pattern Classification</div>
           <div class="proj-desc">Domain-aware QML pipeline using VQE and QAOA variational circuits for spatiotemporal
-            crime pattern classification. Full simulation via Qiskit and PennyLane; submitted to IEEE GLOBECOM 2026.
+            crime pattern classification. Full simulation via Qiskit and PennyLane; presented at IEEE i-COSTE 2026.
           </div>
           <div class="pill-row">
             <span class="pill pill-hl">Qiskit</span><span class="pill pill-hl">PennyLane</span>
@@ -1725,8 +1748,7 @@
           <div class="proj-type">Internship Project &nbsp;·&nbsp; 2024</div>
           <div class="proj-title">Library Management System</div>
           <div class="proj-desc">Full-stack Library Management System built in a professional team using Laravel, MySQL,
-            and RESTful APIs for managing resources, inventory, and member workflows during a software development
-            internship at Business Automation Limited.</div>
+            and RESTful APIs for managing resources, inventory, and member workflows during an unpaid software development internship at Business Automation Limited.</div>
           <div class="pill-row">
             <span class="pill">Laravel</span><span class="pill">PHP</span>
             <span class="pill">MySQL</span><span class="pill">RESTful API</span><span class="pill">JavaScript</span>
@@ -1811,28 +1833,18 @@
         <div class="ls-card reveal" style="transition-delay:.1s">
           <div class="ls-dot"></div>
           <div>
-            <div class="ls-role">Volunteer &amp; Organizer — Flood Relief</div>
-            <div class="ls-org">Manush manusher jonno Foundation &nbsp;·&nbsp; Aug–Sep 2024</div>
-            <div class="ls-desc">Coordinated food and water distribution, fundraising, and community support for
-              flood-affected populations in Noakhali across multiple relief cycles.</div>
+            <div class="ls-role">Volunteer — Flood Relief Program</div>
+            <div class="ls-org">Manusher Jonno Manush Foundation &nbsp;·&nbsp; Aug 2024</div>
+            <div class="ls-desc">Volunteered in one flood relief program, helping with food and water distribution for flood-affected communities in Noakhali.</div>
           </div>
         </div>
         <div class="ls-card reveal" style="transition-delay:.2s">
           <div class="ls-dot"></div>
           <div>
-            <div class="ls-role">Software Development Intern</div>
+            <div class="ls-role">Software Development Intern (Unpaid)</div>
             <div class="ls-org">Business Automation Limited, Dhaka &nbsp;·&nbsp; Feb–Apr 2024</div>
             <div class="ls-desc">Built full-stack web applications using Laravel, MySQL, and RESTful APIs. Selected as
               top-10 intern from the full cohort.</div>
-          </div>
-        </div>
-        <div class="ls-card reveal" style="transition-delay:.3s">
-          <div class="ls-dot"></div>
-          <div>
-            <div class="ls-role">Private Academic Tutor</div>
-            <div class="ls-org">Self-Employed &nbsp;·&nbsp; 2023 – Present</div>
-            <div class="ls-desc">Delivers individualized instruction in science subjects to SSC/HSC students, designing
-              customized lesson plans and assessment frameworks to systematically track learning progress.</div>
           </div>
         </div>
       </div>
@@ -1875,7 +1887,7 @@
 
   <!-- FOOTER — simplified -->
   <footer>
-    <div>© 2025 <span style="color:#4a7a94">Niloy Das</span></div>
+    <div>© 2026 <span style="color:#4a7a94">Niloy Das</span></div>
   </footer>
 
   <script>
